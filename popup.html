@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 240px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      color: #333;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+    }
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    button {
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 13px;
+      text-align: left;
+      transition: background 0.15s;
+    }
+    button:hover {
+      background: #f0f0f0;
+    }
+    button.active {
+      background: #4285f4;
+      color: #fff;
+      border-color: #4285f4;
+    }
+    #status {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>Refreshly</h2>
+  <div class="options">
+    <button data-seconds="5">Every 5 seconds</button>
+    <button data-seconds="10">Every 10 seconds</button>
+    <button data-seconds="30">Every 30 seconds</button>
+    <button data-seconds="60">Every 1 minute</button>
+    <button data-seconds="300">Every 5 minutes</button>
+    <button data-seconds="600">Every 10 minutes</button>
+    <button data-seconds="0">Stop</button>
+  </div>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
